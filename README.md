@@ -121,6 +121,9 @@ The project strictly followed the Class II medical device pathway:
 **Contributions:**
 Contributions and improvements are welcome — especially templates for risk, V&V, system architecture, or regulatory workflows.
 
+## ⭐ Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=sz30/Engineering-Project-Playbook&type=date&legend=top-left)](https://www.star-history.com/#sz30/Engineering-Project-Playbook&type=date&legend=top-left)
 ---
 
 *License: MIT*
